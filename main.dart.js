@@ -141867,7 +141867,7 @@ return null},
 $S:0}
 A.vn.prototype={
 D(a){var s=this.c
-return A.bml("assets/images/logo.png",null,B.dc,null,s,"Flex Nihongo",s)}}
+return A.bml("assets/images/logo.webp",null,B.dc,null,s,"Flex Nihongo",s)}}
 A.l1.prototype={
 J(){return"AppTab."+this.b},
 gco(){switch(this.a){case 0:var s=$.t().a===B.e?"Roadmap":"L\u1ed9 tr\xecnh"
@@ -151371,7 +151371,7 @@ B.nt=new A.HA(0,"polite")
 B.nu=new A.WW(0,"polite")
 B.nv=new A.HA(1,"assertive")
 B.tJ=new A.WW(1,"assertive")
-B.LL=new A.AA("assets/images/logo.png",null,null)
+B.LL=new A.AA("assets/images/logo.webp",null,null)
 B.tK=new A.vp(0,"log")
 B.ks=new A.vp(1,"duration")
 B.tL=new A.vp(2,"seekComplete")
